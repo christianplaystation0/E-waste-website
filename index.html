@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What's Inside Your Smartphone?</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero__bg-grid"></div>
+    <div class="hero__content">
+      <span class="hero__badge">Interactive Teardown</span>
+      <h1 class="hero__title">What's Inside<br/>Your Smartphone?</h1>
+      <p class="hero__sub">Tap any component to discover the materials powering the technology you rely on — and whether they're recyclable or toxic.</p>
+      <a href="#teardown" class="hero__cta">Explore the Teardown</a>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </header>
+
+  <!-- ===== LEGEND ===== -->
+  <section class="legend" id="teardown">
+    <div class="legend__inner">
+      <h2 class="legend__heading">Click any component below</h2>
+      <div class="legend__tags">
+        <div class="legend__item">
+          <span class="legend__dot legend__dot--recyclable"></span>
+          <span>Recyclable</span>
+        </div>
+        <div class="legend__item">
+          <span class="legend__dot legend__dot--toxic"></span>
+          <span>Harmful / Toxic</span>
+        </div>
+        <div class="legend__item">
+          <span class="legend__dot legend__dot--both"></span>
+          <span>Both (if handled correctly)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERACTIVE TEARDOWN ===== -->
+  <section class="teardown">
+    <div class="teardown__container">
+
+      <!-- PHONE ILLUSTRATION -->
+      <div class="phone" id="phone">
+
+        <!-- Phone outer frame -->
+        <div class="phone__frame">
+
+          <!-- Notch -->
+          <div class="phone__notch">
+            <div class="phone__notch-cam"></div>
+            <div class="phone__notch-speaker"></div>
+          </div>
+
+          <!-- Inner body — "exposed internals" -->
+          <div class="phone__internals">
+
+            <!-- CAMERA MODULE — top right -->
+            <button class="component component--cameras" data-component="cameras" aria-label="Cameras">
+              <div class="component__visual cameras-visual">
+                <div class="cam-lens cam-lens--main"></div>
+                <div class="cam-lens cam-lens--ultra"></div>
+                <div class="cam-lens cam-lens--tele"></div>
+                <div class="cam-flash"></div>
+              </div>
+              <span class="component__label">Cameras</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- DISPLAY & GLASS — top left -->
+            <button class="component component--display" data-component="display" aria-label="Display & Glass">
+              <div class="component__visual display-visual">
+                <div class="display-layer display-layer--1"></div>
+                <div class="display-layer display-layer--2"></div>
+                <div class="display-layer display-layer--3"></div>
+                <div class="display-connector"></div>
+              </div>
+              <span class="component__label">Display</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- MOTHERBOARD — middle -->
+            <button class="component component--motherboard" data-component="motherboard" aria-label="Motherboard">
+              <div class="component__visual motherboard-visual">
+                <div class="chip chip--cpu">
+                  <span>A17</span>
+                </div>
+                <div class="chip chip--modem"></div>
+                <div class="chip chip--memory"></div>
+                <div class="trace trace--1"></div>
+                <div class="trace trace--2"></div>
+                <div class="trace trace--3"></div>
+                <div class="trace trace--4"></div>
+                <div class="smd smd--1"></div>
+                <div class="smd smd--2"></div>
+                <div class="smd smd--3"></div>
+                <div class="smd smd--4"></div>
+                <div class="smd smd--5"></div>
+              </div>
+              <span class="component__label">Motherboard</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- SPEAKERS — right side middle -->
+            <button class="component component--speakers" data-component="speakers" aria-label="Speakers & Mic">
+              <div class="component__visual speakers-visual">
+                <div class="speaker-grille">
+                  <div class="speaker-hole"></div>
+                  <div class="speaker-hole"></div>
+                  <div class="speaker-hole"></div>
+                  <div class="speaker-hole"></div>
+                  <div class="speaker-hole"></div>
+                  <div class="speaker-hole"></div>
+                </div>
+                <div class="speaker-magnet"></div>
+              </div>
+              <span class="component__label">Speakers</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- BATTERY — large center -->
+            <button class="component component--battery" data-component="battery" aria-label="Battery">
+              <div class="component__visual battery-visual">
+                <div class="battery-cell">
+                  <div class="battery-label">
+                    <span class="battery-label__title">Li-ion</span>
+                    <span class="battery-label__specs">3.87V ⎓ 11.15Wh</span>
+                  </div>
+                  <div class="battery-warning">⚠</div>
+                  <div class="battery-tab"></div>
+                </div>
+              </div>
+              <span class="component__label">Battery</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- FRAME — along the edge -->
+            <button class="component component--frame" data-component="frame" aria-label="Frame & Housing">
+              <div class="component__visual frame-visual">
+                <div class="frame-edge frame-edge--top"></div>
+                <div class="frame-edge frame-edge--right"></div>
+                <div class="frame-edge frame-edge--bottom"></div>
+                <div class="frame-edge frame-edge--left"></div>
+              </div>
+              <span class="component__label">Frame</span>
+              <span class="component__pulse"></span>
+            </button>
+
+            <!-- CHARGING PORT — bottom -->
+            <button class="component component--charging" data-component="charging" aria-label="Charging Port">
+              <div class="component__visual charging-visual">
+                <div class="usbc-port">
+                  <div class="usbc-pins"></div>
+                </div>
+                <div class="charging-flex"></div>
+              </div>
+              <span class="component__label">Charging Port</span>
+              <span class="component__pulse"></span>
+            </button>
+
+          </div>
+
+          <!-- Home indicator -->
+          <div class="phone__home-indicator"></div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== POPUP OVERLAY ===== -->
+  <div class="popup-overlay" id="popupOverlay">
+    <div class="popup-card" id="popupCard">
+      <button class="popup-card__close" id="popupClose" aria-label="Close">&times;</button>
+      <div class="popup-card__icon" id="popupIcon"></div>
+      <h2 class="popup-card__title" id="popupTitle"></h2>
+      <div class="popup-card__materials" id="popupMaterials"></div>
+      <div class="popup-card__status" id="popupStatus"></div>
+      <p class="popup-card__note" id="popupNote"></p>
+      <div class="popup-card__fun-fact" id="popupFunFact"></div>
+    </div>
+  </div>
+
+  <!-- ===== MATERIAL BREAKDOWN TABLE ===== -->
+  <section class="breakdown" id="breakdown">
+    <div class="breakdown__inner">
+      <h2 class="breakdown__title reveal">Material Breakdown</h2>
+      <p class="breakdown__sub reveal">Every material has a story. Here's where they live inside your phone.</p>
+
+      <div class="breakdown__table-wrap reveal">
+        <table class="breakdown__table">
+          <thead>
+            <tr>
+              <th>Material</th>
+              <th>Found In</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="mat-dot mat-dot--recyclable"></span>Aluminum</td>
+              <td>Frame, camera housing, internal shields</td>
+              <td><span class="status-badge status-badge--recyclable">Recyclable</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--recyclable"></span>Copper</td>
+              <td>Wiring, charging port, motherboard, speakers</td>
+              <td><span class="status-badge status-badge--recyclable">Recyclable</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--both"></span>Gold</td>
+              <td>Connectors, contacts, circuitry</td>
+              <td><span class="status-badge status-badge--both">Both</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--toxic"></span>Lead</td>
+              <td>Solder, certain electronic components</td>
+              <td><span class="status-badge status-badge--toxic">Harmful / Toxic</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--toxic"></span>Cobalt</td>
+              <td>Battery cathode</td>
+              <td><span class="status-badge status-badge--toxic">Harmful / Toxic</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--both"></span>Lithium</td>
+              <td>Battery electrolyte</td>
+              <td><span class="status-badge status-badge--both">Both</span></td>
+            </tr>
+            <tr>
+              <td><span class="mat-dot mat-dot--both"></span>Rare-earth Elements</td>
+              <td>Magnets, vibration motor, speakers, sensors</td>
+              <td><span class="status-badge status-badge--both">Both</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats reveal">
+    <div class="stats__inner">
+      <div class="stat-card">
+        <span class="stat-card__number" data-target="80">0</span><span class="stat-card__unit">%</span>
+        <p class="stat-card__label">of a smartphone is recyclable</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__number" data-target="62">0</span><span class="stat-card__unit">+</span>
+        <p class="stat-card__label">different metals in one device</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__number" data-target="5">0</span><span class="stat-card__unit">B</span>
+        <p class="stat-card__label">smartphones produced since 2007</p>
+      </div>
+      <div class="stat-card">
+        <span class="stat-card__number" data-target="17">0</span><span class="stat-card__unit">%</span>
+        <p class="stat-card__label">of e-waste is properly recycled</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-section reveal">
+    <h2>Recycle Responsibly</h2>
+    <p>Your old phone contains valuable — and sometimes hazardous — materials. Don't throw it in the trash.</p>
+    <a href="https://www.epa.gov/recycle/electronics-donation-and-recycling" target="_blank" rel="noopener" class="cta-btn">Find a Recycling Center</a>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>&copy; 2026 Smartphone Teardown &mdash; Built for awareness, not for profit.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
